@@ -73,6 +73,7 @@ fhEVM is a technology that enables confidential smart contracts on the Ethereum 
 - [Onchain Blind Auctions Using Homomorphic Encryption and the fhEVM](https://www.zama.ai/post/on-chain-blind-auctions-using-homomorphic-encryption)
 - [Exploring Zama](https://furkanakal.com/exploring-zama)
 - [An Intro to Fully Homomorphic Encryption for Engineers](https://blog.sunscreen.tech/an-intro-to-fully-homomorphic-encryption-for-engineers/)
+- [I ❤ PETs (Homomorphic Encryption for Private Inference)](https://i-love-pets.github.io/pet-architectures/he-private-inference-api/)
 - [Fully Homomorphic Encryption, the Holy Grail of Computing, by Messari](https://messari.io/report/fully-homomorphic-encryption-the-holy-grail-of-computing)
 - [ZKPs, FHE, MPC: Managing Private State in Blockchains, by Alliance](https://medium.com/alliancedao/zkps-fhe-mpc-managing-private-state-in-blockchains-17cc3661007d)
 - [The Dawn of On-Chain FHE, by Kyle Samani](https://multicoin.capital/2023/09/26/the-dawn-of-on-chain-fhe/)
